@@ -1,0 +1,35 @@
+[
+  {
+    "filename": "模拟出货报告-1.png",
+    "fields": {
+      "document_type": "出货检验报告",
+      "batch_number": "BATCH-20260428-X01",
+      "inspector": "张三",
+      "inspection_date": "2026-04-28",
+      "defect_rate": "0.5%",
+      "conclusion": "合格"
+    }
+  },
+  {
+    "filename": "模拟出货报告-2.png",
+    "fields": {
+      "document_type": "出货检验报告",
+      "batch_number": "BATCH-20260428-X02",
+      "inspector": "李四",
+      "inspection_date": "2026-04-29",
+      "defect_rate": "3.0%",
+      "conclusion": "不合格"
+    }
+  },
+  {
+    "filename": "模拟出货报告-3.png",
+    "fields": {
+      "document_type": "出货检验报告",
+      "batch_number": "BATCH-20260428-X03",
+      "inspector": "王五",
+      "inspection_date": "2026-04-30",
+      "defect_rate": "0.2%",
+      "conclusion": "合格"
+    }
+  }
+]
